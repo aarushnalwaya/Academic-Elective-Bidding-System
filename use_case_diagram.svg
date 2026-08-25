@@ -1,0 +1,128 @@
+<svg viewBox="0 0 1020 780" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1020" height="780" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="510" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">
+    Use-Case Diagram: Academic Elective Bidding &amp; Allocation System
+  </text>
+
+  <!-- Arrow marker defs -->
+  <defs>
+    <marker id="openArrow" markerWidth="14" markerHeight="14" refX="10" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10" fill="none" stroke="#555577" stroke-width="1.5"/>
+    </marker>
+    <marker id="assocArrow" markerWidth="10" markerHeight="10" refX="0" refY="5" orient="auto">
+      <path d="M0,0 L0,10" fill="none" stroke="#333344" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <!-- System boundary -->
+  <rect x="150" y="55" width="740" height="680" rx="6" fill="#f7f8fc" stroke="#3a3a5c" stroke-width="2"/>
+  <text x="520" y="80" text-anchor="middle" font-size="15" font-weight="bold" fill="#3a3a5c">
+    Elective Bidding &amp; Allocation System
+  </text>
+
+  <!-- ==================== ACTORS ==================== -->
+  <!-- Student actor (left) -->
+  <g stroke="#1a1a2e" stroke-width="2" fill="none">
+    <circle cx="65" cy="380" r="14" fill="#ffffff"/>
+    <line x1="65" y1="394" x2="65" y2="435"/>
+    <line x1="40" y1="410" x2="90" y2="410"/>
+    <line x1="65" y1="435" x2="45" y2="465"/>
+    <line x1="65" y1="435" x2="85" y2="465"/>
+  </g>
+  <text x="65" y="485" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a2e">Student</text>
+
+  <!-- Academic Registrar actor (right) -->
+  <g stroke="#1a1a2e" stroke-width="2" fill="none">
+    <circle cx="955" cy="380" r="14" fill="#ffffff"/>
+    <line x1="955" y1="394" x2="955" y2="435"/>
+    <line x1="930" y1="410" x2="980" y2="410"/>
+    <line x1="955" y1="435" x2="935" y2="465"/>
+    <line x1="955" y1="435" x2="975" y2="465"/>
+  </g>
+  <text x="955" y="485" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a2e">Academic</text>
+  <text x="955" y="500" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a2e">Registrar</text>
+
+  <!-- ==================== USE CASES ==================== -->
+  <!-- Student side -->
+  <ellipse cx="300" cy="115" rx="100" ry="34" fill="#eaf1ff" stroke="#2952a3" stroke-width="1.5"/>
+  <text x="300" y="119" text-anchor="middle" font-size="12.5" fill="#1a1a2e">View Elective Catalog</text>
+
+  <ellipse cx="300" cy="225" rx="100" ry="34" fill="#eaf1ff" stroke="#2952a3" stroke-width="1.5"/>
+  <text x="300" y="229" text-anchor="middle" font-size="12.5" fill="#1a1a2e">Submit Elective Bid</text>
+
+  <ellipse cx="300" cy="335" rx="100" ry="34" fill="#eaf1ff" stroke="#2952a3" stroke-width="1.5"/>
+  <text x="300" y="339" text-anchor="middle" font-size="12.5" fill="#1a1a2e">Modify Bid</text>
+
+  <ellipse cx="300" cy="640" rx="100" ry="34" fill="#eaf1ff" stroke="#2952a3" stroke-width="1.5"/>
+  <text x="300" y="644" text-anchor="middle" font-size="12.5" fill="#1a1a2e">View Allocation Result</text>
+
+  <!-- Shared / included -->
+  <ellipse cx="580" cy="225" rx="100" ry="34" fill="#fff3e0" stroke="#b06a00" stroke-width="1.5"/>
+  <text x="580" y="221" text-anchor="middle" font-size="12" fill="#1a1a2e">Validate</text>
+  <text x="580" y="235" text-anchor="middle" font-size="12" fill="#1a1a2e">Prerequisites</text>
+
+  <!-- Registrar side -->
+  <ellipse cx="580" cy="400" rx="100" ry="34" fill="#eafbea" stroke="#1c7a1c" stroke-width="1.5"/>
+  <text x="580" y="404" text-anchor="middle" font-size="12.5" fill="#1a1a2e">Run Allocation Solver</text>
+
+  <ellipse cx="820" cy="400" rx="100" ry="34" fill="#fff3e0" stroke="#b06a00" stroke-width="1.5"/>
+  <text x="820" y="396" text-anchor="middle" font-size="12" fill="#1a1a2e">Resolve Timetable</text>
+  <text x="820" y="410" text-anchor="middle" font-size="12" fill="#1a1a2e">Conflicts</text>
+
+  <ellipse cx="580" cy="520" rx="100" ry="34" fill="#eafbea" stroke="#1c7a1c" stroke-width="1.5"/>
+  <text x="580" y="516" text-anchor="middle" font-size="12" fill="#1a1a2e">Publish Allocation</text>
+  <text x="580" y="530" text-anchor="middle" font-size="12" fill="#1a1a2e">Results</text>
+
+  <ellipse cx="820" cy="520" rx="100" ry="34" fill="#ffe9ec" stroke="#a3143d" stroke-width="1.5"/>
+  <text x="820" y="516" text-anchor="middle" font-size="12" fill="#1a1a2e">Request Manual</text>
+  <text x="820" y="530" text-anchor="middle" font-size="12" fill="#1a1a2e">Override</text>
+
+  <!-- ==================== ASSOCIATIONS (actor - use case) ==================== -->
+  <g stroke="#333344" stroke-width="1.4">
+    <line x1="79" y1="360" x2="205" y2="130"/>
+    <line x1="90" y1="400" x2="200" y2="235"/>
+    <line x1="90" y1="415" x2="200" y2="330"/>
+    <line x1="79" y1="440" x2="215" y2="620"/>
+
+    <line x1="941" y1="395" x2="672" y2="400"/>
+    <line x1="930" y1="420" x2="672" y2="515"/>
+    <line x1="941" y1="440" x2="895" y2="510"/>
+  </g>
+
+  <!-- ==================== <<include>> RELATIONSHIPS ==================== -->
+  <!-- Submit Elective Bid -> Validate Prerequisites -->
+  <line x1="400" y1="225" x2="480" y2="225" stroke="#555577" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="440" y="215" text-anchor="middle" font-size="11" font-style="italic" fill="#555577">&lt;&lt;include&gt;&gt;</text>
+
+  <!-- Run Allocation Solver -> Resolve Timetable Conflicts -->
+  <line x1="680" y1="405" x2="720" y2="402" stroke="#555577" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="700" y="392" text-anchor="middle" font-size="11" font-style="italic" fill="#555577">&lt;&lt;include&gt;&gt;</text>
+
+  <!-- ==================== <<extend>> RELATIONSHIPS ==================== -->
+  <!-- Modify Bid -> Submit Elective Bid -->
+  <line x1="300" y1="301" x2="300" y2="259" stroke="#555577" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="365" y="285" text-anchor="middle" font-size="11" font-style="italic" fill="#555577">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- Request Manual Override -> Publish Allocation Results -->
+  <line x1="720" y1="500" x2="680" y2="510" stroke="#555577" stroke-width="1.5" stroke-dasharray="6,4" marker-end="url(#openArrow)"/>
+  <text x="730" y="475" text-anchor="middle" font-size="11" font-style="italic" fill="#555577">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- ==================== LEGEND ==================== -->
+  <g>
+    <rect x="170" y="710" width="14" height="14" fill="#eaf1ff" stroke="#2952a3"/>
+    <text x="190" y="722" font-size="11.5" fill="#1a1a2e">Student-initiated use case</text>
+
+    <rect x="380" y="710" width="14" height="14" fill="#eafbea" stroke="#1c7a1c"/>
+    <text x="400" y="722" font-size="11.5" fill="#1a1a2e">Registrar-initiated use case</text>
+
+    <rect x="610" y="710" width="14" height="14" fill="#fff3e0" stroke="#b06a00"/>
+    <text x="630" y="722" font-size="11.5" fill="#1a1a2e">Included use case</text>
+
+    <rect x="790" y="710" width="14" height="14" fill="#ffe9ec" stroke="#a3143d"/>
+    <text x="810" y="722" font-size="11.5" fill="#1a1a2e">Extending use case</text>
+  </g>
+</svg>
